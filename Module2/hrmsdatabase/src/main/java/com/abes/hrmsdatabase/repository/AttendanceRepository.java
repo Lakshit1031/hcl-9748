@@ -1,13 +1,28 @@
 package com.abes.hrmsdatabase.repository;
 
 import com.abes.hrmsdatabase.model.Attendance;
-import com.abes.hrmsdatabase.model.Employee;
 import org.springframework.data.jpa.repository.JpaRepository;
-import java.time.LocalDate;
-import java.util.List;
-import java.util.Optional;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
+import org.springframework.stereotype.Repository;
 
-public interface AttendanceRepository extends JpaRepository<Attendance, Long> {
-    Optional<Attendance> findByEmployeeAndAttendanceDate(Employee employee, LocalDate date);
-    List<Attendance> findByEmployeeOrderByAttendanceDateDesc(Employee employee);
+import java.time.LocalDate;
+
+@Repository
+public interface AttendanceRepository extends JpaRepository<Attendance,Long> {
+    //boolean existsByEmployeeEmpIdAndAttendanceDate(Long empId, LocalDate attendanceDate);
+
+    @Query("""
+		        SELECT COUNT(DISTINCT a.attendancedate)
+		        FROM attendance a
+		        WHERE a.employee.empId = :empId
+		        AND a.attendancedate BETWEEN :startDate AND :endDate
+		    """)
+    long countPresentDays(
+            @Param("empId") long empId,
+            @Param("startDate") LocalDate startDate,
+            @Param("endDate") LocalDate endDate
+    );
+
+
 }

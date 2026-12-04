@@ -1,11 +1,11 @@
 package com.abes.hrmsdatabase.model;
 
 import jakarta.persistence.*;
+
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-@Entity
-@Table(name = "attendance", uniqueConstraints = @UniqueConstraint(columnNames = {"emp_id", "attendance_date"}))
+@Entity(name="attendance")
 public class Attendance {
 
     public Attendance(){
@@ -14,32 +14,22 @@ public class Attendance {
     @Id
     @Column(name="attendanceid", nullable = false, unique = true)
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long attendanceId;
 
-    private long attendanceId;
-
-
-    @ManyToOne
-    @JoinColumn(name = "emp_id", nullable = false)
+    @ManyToOne(fetch = FetchType.EAGER)
+    @JoinColumn(name = "empid")
     private Employee employee;
 
-    @Column(name = "attendance_date", nullable = false)
-    private LocalDate attendanceDate;
-
+    @Column(nullable = false)
+    private LocalDate attendancedate;
 
     private LocalDateTime inTime;
     private LocalDateTime outTime;
 
-    public Attendance(
-            long attendanceId,
-            Employee employee,
-            LocalDate attendanceDate,
-            LocalDateTime inTime,
-            LocalDateTime outTime,
-            String comment) {
-
+    public Attendance(Long attendanceId, Employee employee, LocalDate attendancedate, LocalDateTime inTime, LocalDateTime outTime, String comment) {
         this.attendanceId = attendanceId;
         this.employee = employee;
-        this.attendanceDate = attendanceDate;
+        this.attendancedate = attendancedate;
         this.inTime = inTime;
         this.outTime = outTime;
         this.comment = comment;
@@ -53,7 +43,7 @@ public class Attendance {
         this.comment = comment;
     }
 
-    public long getAttendanceId() {
+    public Long getAttendanceId() {
         return attendanceId;
     }
 
@@ -69,12 +59,12 @@ public class Attendance {
         this.employee = employee;
     }
 
-    public LocalDate getAttendanceDate() {
-        return attendanceDate;
+    public LocalDate getAttendancedate() {
+        return attendancedate;
     }
 
-    public void setAttendanceDate(LocalDate attendanceDate) {
-        this.attendanceDate = attendanceDate;
+    public void setAttendancedate(LocalDate attendancedate) {
+        this.attendancedate = attendancedate;
     }
 
     public LocalDateTime getInTime() {
