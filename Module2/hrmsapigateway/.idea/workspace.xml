@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fda8e775-453f-4d65-aa85-26ac33565eff" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/eslint.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/public/favicon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/public/icons.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/App.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/App.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/Component/Dashboard.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/Component/Home.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/Component/Login.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/Component/Registration.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/Component/SampleCode.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/Component/UseFetchApi.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/api.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/assets/hero.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/assets/react.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/assets/vite.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/index.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/src/main.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsFrontend/vite.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/PayrollApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/client/AttendanceClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/client/AttendanceResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/controller/PayrollController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/entity/Payroll.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/entity/SalaryStructure.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/repository/PayrollRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/repository/SalaryStructureRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/java/com/abes/payroll/service/PayrollService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsPayroll/src/test/java/com/abes/payroll/PayrollApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsapigateway.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/abes/gateway/GatewayApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/abes/gateway/GatewayApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/HrmsdatabaseApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/controller/AttendanceController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/controller/EmployeeController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/dto/MonthlyAttendanceResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/model/Attendance.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/model/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/repository/AttendanceRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/repository/EmployeeRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/service/AttendanceService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/java/com/abes/hrmsdatabase/service/EmployeeService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/resources/application-mysql.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/test/java/com/abes/hrmsdatabase/HrmsFlowTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmsdatabase/src/test/java/com/abes/hrmsdatabase/HrmsdatabaseApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/src/main/java/com/abes/hrmseurekaserver/HrmseurekaserverApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../hrmseurekaserver/src/test/java/com/abes/hrmseurekaserver/HrmseurekaserverApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000000004" />
+      <entry key="S30" value="1.000013218448534" />
+      <entry key="S60" value="1.0072261580974942" />
+      <entry key="M2" value="1.2159502634710917" />
+      <entry key="M5" value="2.841463743607519" />
+      <entry key="M10" value="4.8241328564587835" />
+      <entry key="M15" value="5.887016847911366" />
+      <entry key="M30" value="7.2502798213737645" />
+      <entry key="H1" value="8.070554700199065" />
+      <entry key="H2" value="8.520756127306232" />
+      <entry key="H4" value="8.756632201453328" />
+      <entry key="D1" value="8.958908331108372" />
+      <entry key="W1" value="8.994116639028455" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.16042823719536303" />
+      <entry key="MS500" value="0.6935154845656926" />
+      <entry key="S2" value="0.9125654885434519" />
+      <entry key="S5" value="0.9640634460492294" />
+      <entry key="S10" value="0.9818673260931083" />
+      <entry key="S30" value="0.9939319472713304" />
+      <entry key="S60" value="1.0041313411111876" />
+      <entry key="M2" value="1.2135296809867933" />
+      <entry key="M5" value="2.837471924410106" />
+      <entry key="M10" value="4.820214223140529" />
+      <entry key="M15" value="5.883707133285973" />
+      <entry key="M30" value="7.248174415439354" />
+      <entry key="H1" value="8.06936572357892" />
+      <entry key="H2" value="8.520124143780302" />
+      <entry key="H4" value="8.756306374277113" />
+      <entry key="D1" value="8.958852619723151" />
+      <entry key="W1" value="8.994108645261722" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mx41TxoDqPCb0XRlZAznn3Uwag" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.GatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/laksh/OneDrive/Desktop/JAVA_FULL_STACK/Module2/hrmsapigateway&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.abes.gateway.GatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fda8e775-453f-4d65-aa85-26ac33565eff" name="Changes" comment="" />
+      <created>1796278670460</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796278670460</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
