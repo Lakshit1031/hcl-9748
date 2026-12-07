@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS hrms_payroll CHARACTER SET utf8mb4;
+GRANT ALL PRIVILEGES ON hrms_payroll.* TO 'hrms'@'%';

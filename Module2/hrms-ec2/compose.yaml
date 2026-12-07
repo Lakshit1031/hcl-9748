@@ -1,0 +1,98 @@
+x-java: &java
+  restart: unless-stopped
+  environment:
+    JAVA_TOOL_OPTIONS: "-Xms96m -Xmx512m"
+x-client: &client
+  JAVA_TOOL_OPTIONS: "-Xms96m -Xmx512m"
+  EUREKA_INSTANCE_PREFER_IP_ADDRESS: "true"
+  SERVER_ERROR_INCLUDE_STACKTRACE: never
+  SERVER_ERROR_INCLUDE_MESSAGE: always
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Run setup-demo.sh first}
+      MYSQL_DATABASE: abeshclhrms
+      MYSQL_USER: hrms
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Run setup-demo.sh first}
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./init-mysql.sql:/docker-entrypoint-initdb.d/01-hrms.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -h 127.0.0.1 -u hrms -D hrms_payroll -e 'SELECT 1' >/dev/null"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 30s
+
+  eureka:
+    <<: *java
+    build:
+      context: .
+      dockerfile: Java.Dockerfile
+      args: { MODULE: hrmseurekaserver }
+
+  attendance:
+    <<: *java
+    build:
+      context: .
+      dockerfile: Java.Dockerfile
+      args: { MODULE: hrmsdatabase }
+    depends_on:
+      mysql: { condition: service_healthy }
+      eureka: { condition: service_started }
+    command: ["--eureka.client.service-url.defaultZone=http://eureka:8761/eureka/"]
+    environment:
+      <<: *client
+      DB_URL: "jdbc:mysql://mysql:3306/abeshclhrms?allowPublicKeyRetrieval=true&serverTimezone=UTC"
+      DB_USERNAME: hrms
+      DB_PASSWORD: ${MYSQL_PASSWORD:?Run setup-demo.sh first}
+
+  payroll:
+    <<: *java
+    build:
+      context: .
+      dockerfile: Java.Dockerfile
+      args: { MODULE: hrmsPayroll }
+    depends_on:
+      mysql: { condition: service_healthy }
+      eureka: { condition: service_started }
+    command: ["--eureka.client.service-url.defaultZone=http://eureka:8761/eureka/"]
+    environment:
+      <<: *client
+      DB_URL: "jdbc:mysql://mysql:3306/hrms_payroll?allowPublicKeyRetrieval=true&serverTimezone=UTC"
+      DB_USERNAME: hrms
+      DB_PASSWORD: ${MYSQL_PASSWORD:?Run setup-demo.sh first}
+
+  gateway:
+    <<: *java
+    build:
+      context: .
+      dockerfile: Java.Dockerfile
+      args: { MODULE: hrmsapigateway }
+    depends_on: [eureka, attendance, payroll]
+    command: ["--eureka.client.service-url.defaultZone=http://eureka:8761/eureka/"]
+    environment: *client
+
+  web:
+    build:
+      context: .
+      dockerfile: Frontend.Dockerfile
+    restart: unless-stopped
+    depends_on: [gateway]
+    environment:
+      HRMS_SITE: ${HRMS_SITE:-:80}
+      SHOWCASE_HASH: ${SHOWCASE_HASH:?Run setup-demo.sh first}
+    ports:
+      - "${HRMS_BIND:-127.0.0.1}:80:80"
+      - "${HRMS_BIND:-127.0.0.1}:443:443"
+    volumes:
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  mysql-data:
+  caddy-data:
+  caddy-config:
